@@ -13,20 +13,20 @@ public class ScrollTweaksConfig extends Config {
 
 
     @Switch(
-        title = "Disable Hotbar Scrolling",
-        description = "Remove the ability to scroll through your hotbar."
+        title = "scrolltweaks.config.disable-hotbar-scrolling",
+        description = "scrolltweaks.config.disable-hotbar-scrolling.description"
     )
     public boolean disableHotbarScrolling;
 
     @Switch(
-        title = "Invert Hotbar Scrolling",
-        description = "Change the direction of scrolling in your hotbar."
+        title = "scrolltweaks.config.invert-hotbar-scrolling",
+        description = "scrolltweaks.config.invert-hotbar-scrolling.description"
     )
     public boolean invertHotbarScrolling;
 
     @Switch(
-        title = "Prevent Overflow Hotbar Scrolling",
-        description = "Prevent from directly scrolling between the first and last hotbar slot."
+        title = "scrolltweaks.config.prevent-overflow-hotbar-scrolling",
+        description = "scrolltweaks.config.prevent-overflow-hotbar-scrolling.description"
     )
     public boolean preventOverflowHotbarScrolling;
 }
