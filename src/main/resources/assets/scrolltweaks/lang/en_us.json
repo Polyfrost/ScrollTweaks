@@ -1,0 +1,8 @@
+{
+  "scrolltweaks.config.disable-hotbar-scrolling": "Disable Hotbar Scrolling",
+  "scrolltweaks.config.disable-hotbar-scrolling.description": "Remove the ability to scroll through your hotbar.",
+  "scrolltweaks.config.invert-hotbar-scrolling": "Invert Hotbar Scrolling",
+  "scrolltweaks.config.invert-hotbar-scrolling.description": "Change the direction of scrolling in your hotbar.",
+  "scrolltweaks.config.prevent-overflow-hotbar-scrolling": "Prevent Overflow Hotbar Scrolling",
+  "scrolltweaks.config.prevent-overflow-hotbar-scrolling.description": "Prevent from directly scrolling between the first and last hotbar slot."
+}

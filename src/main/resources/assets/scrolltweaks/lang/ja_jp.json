@@ -1,0 +1,8 @@
+{
+  "scrolltweaks.config.disable-hotbar-scrolling": "ホットバーのスクロールを無効化",
+  "scrolltweaks.config.disable-hotbar-scrolling.description": "ホットバーをスクロールで切り替えられなくします。",
+  "scrolltweaks.config.invert-hotbar-scrolling": "ホットバーのスクロールを反転",
+  "scrolltweaks.config.invert-hotbar-scrolling.description": "ホットバーのスクロール方向を逆にします。",
+  "scrolltweaks.config.prevent-overflow-hotbar-scrolling": "ホットバーの端での折り返しを防ぐ",
+  "scrolltweaks.config.prevent-overflow-hotbar-scrolling.description": "ホットバーの最初と最後のスロットの間を直接スクロールで行き来できないようにします。"
+}
